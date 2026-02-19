@@ -32,6 +32,9 @@ ENV/
 # Uploads & processed files
 backend/uploads/
 backend/data/
+backend/outputs/
+backend/temp/
+backend/logs/
 *.csv
 !backend/app/**/*.csv
 
